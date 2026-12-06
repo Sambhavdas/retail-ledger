@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Discount Impact Calculator | Retail Ledger</title>
+<meta name="description" content="See how two discount rates change the selling price and gross profit per item.">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/calculators.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html"><span aria-hidden="true">↗</span> Retail Ledger</a><nav aria-label="Calculators"><a href="../profit-margin/index.html">Profit Margin</a><a href="../discount-impact/index.html">Discount Impact</a><a href="../break-even/index.html">Break-Even</a></nav></div></header>
+<main class="wrap" id="main">
+<header class="page-heading"><a class="back" href="../index.html">← All calculators</a><h1>Discount Impact Calculator</h1><p class="intro">See how two discount rates change the selling price and gross profit per item.</p></header>
+<div class="workspace"><form data-tool="discount-impact" class="panel" novalidate><h2>Your figures</h2><p>Enter numbers without currency symbols or commas.</p><div class="fields"><label for="price">Regular selling price (₹)<input id="price" name="price" inputmode="decimal" type="text" maxlength="16" required placeholder="e.g. 180" data-example="180"></label><label for="cost">Purchase cost (₹)<input id="cost" name="cost" inputmode="decimal" type="text" maxlength="16" required placeholder="e.g. 120" data-example="120"></label><label for="first">First discount (%)<input id="first" name="first" inputmode="decimal" type="text" maxlength="16" required placeholder="e.g. 10" data-example="10"></label><label for="second">Second discount (%)<input id="second" name="second" inputmode="decimal" type="text" maxlength="16" required placeholder="e.g. 15" data-example="15"></label></div>
+<p id="error" class="error" role="alert" hidden></p><div class="actions"><button class="button" type="submit">Calculate</button><button type="button" id="example">Try example</button><button type="reset">Reset</button></div><noscript><p>Enable JavaScript to use this calculator. You can still read the formula and example below.</p></noscript></form>
+<section class="panel results"><h2>Estimated result</h2><div id="result" role="status" aria-live="polite"><p>Enter your figures to see an estimate.</p></div><div class="assumptions"><h3>Assumptions and limitations</h3><p>The comparison assumes the same purchase cost and one discount per sale. It does not estimate changes in sales volume or include taxes, extra fees or overhead.</p></div></section></div>
+<div class="guide"><section><h2>How it works</h2><p>Discounted price = regular price × (1 − discount rate ÷ 100), rounded to the nearest paisa. Gross profit per unit = discounted price − purchase cost.</p><h3>Worked example</h3><p>On a ₹180 item costing ₹120, a 10% discount leaves ₹42 gross profit per unit. A 15% discount leaves ₹33, which is ₹9 less per unit.</p></section><section><h2>Common questions</h2><details><summary>Can I compare a discount with no offer?</summary><p>Yes. Set one discount to 0% to compare it with your regular price.</p></details><details><summary>What does a negative gross profit mean?</summary><p>The discounted price is below your purchase cost. You lose the displayed amount on each sale before other expenses.</p></details></section></div>
+<section class="related"><h2>Other calculators</h2><a href="../profit-margin/index.html">Profit Margin Calculator →</a><a href="../break-even/index.html">Break-Even Calculator →</a></section></main>
+<footer class="wrap footer">Retail Ledger · An independent data analytics portfolio project</footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Break-Even Calculator | Retail Ledger</title>
+<meta name="description" content="Estimate the number of whole units you need to sell to cover your monthly fixed costs.">
+<link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/calculators.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="brand" href="../index.html"><span aria-hidden="true">↗</span> Retail Ledger</a><nav aria-label="Calculators"><a href="../profit-margin/index.html">Profit Margin</a><a href="../discount-impact/index.html">Discount Impact</a><a href="../break-even/index.html">Break-Even</a></nav></div></header>
+<main class="wrap" id="main">
+<header class="page-heading"><a class="back" href="../index.html">← All calculators</a><h1>Break-Even Calculator</h1><p class="intro">Estimate the number of whole units you need to sell to cover your monthly fixed costs.</p></header>
+<div class="workspace"><form data-tool="break-even" class="panel" novalidate><h2>Your figures</h2><p>Enter numbers without currency symbols or commas.</p><div class="fields"><label for="price">Selling price per unit (₹)<input id="price" name="price" inputmode="decimal" type="text" maxlength="16" required placeholder="e.g. 180" data-example="180"></label><label for="cost">Variable cost per unit (₹)<input id="cost" name="cost" inputmode="decimal" type="text" maxlength="16" required placeholder="e.g. 120" data-example="120"></label><label for="fixed">Monthly fixed costs (₹)<input id="fixed" name="fixed" inputmode="decimal" type="text" maxlength="16" required placeholder="e.g. 15000" data-example="15000"></label></div>
+<p id="error" class="error" role="alert" hidden></p><div class="actions"><button class="button" type="submit">Calculate</button><button type="button" id="example">Try example</button><button type="reset">Reset</button></div><noscript><p>Enable JavaScript to use this calculator. You can still read the formula and example below.</p></noscript></form>
+<section class="panel results"><h2>Estimated result</h2><div id="result" role="status" aria-live="polite"><p>Enter your figures to see an estimate.</p></div><div class="assumptions"><h3>Assumptions and limitations</h3><p>This model assumes one product and constant prices and costs. Include variable expenses such as packaging in the per-unit cost and monthly expenses such as rent in fixed costs. Actual sales may vary.</p></div></section></div>
+<div class="guide"><section><h2>How it works</h2><p>Contribution per unit = selling price − variable cost per unit. Break-even units = monthly fixed costs ÷ contribution per unit, rounded up to the next whole unit.</p><h3>Worked example</h3><p>With a ₹180 price, ₹120 variable cost and ₹15,000 monthly fixed costs, each unit contributes ₹60. You need to sell 250 units, or ₹45,000 in sales, to cover the costs entered.</p></section><section><h2>Common questions</h2><details><summary>What if my selling price equals my variable cost?</summary><p>Each sale contributes ₹0 toward rent and other fixed costs. If fixed costs are positive, selling more units cannot cover them at that price.</p></details><details><summary>Why does the calculator round up?</summary><p>You must sell whole units. If the calculation gives 250.2, you need 251 units to cover the costs.</p></details></section></div>
+<section class="related"><h2>Other calculators</h2><a href="../profit-margin/index.html">Profit Margin Calculator →</a><a href="../discount-impact/index.html">Discount Impact Calculator →</a></section></main>
+<footer class="wrap footer">Retail Ledger · An independent data analytics portfolio project</footer>
+</body>
+</html>
