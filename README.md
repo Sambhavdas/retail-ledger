@@ -12,4 +12,4 @@ Use **Reset** to clear the form and the result. Figures stay in the browser. Eac
 
 The site uses plain HTML, CSS and JavaScript. Page copy lives in the respective HTML file. Shared styles and calculator logic live in `assets`.
 
-The sitemap uses a local preview address. Replace `http://localhost:8000` in all four entries with the verified production origin before submitting it to search engines.
+The public site is at https://retail-ledger.vercel.app/. Update the sitemap if the production domain changes.
